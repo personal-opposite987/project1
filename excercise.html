@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <p><a href="index.html">⬅ Back to Home</a></p>
+
+  <h2>Exercise Tracker</h2>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Workout</th>
+      </tr>
+    </thead>
+    <tbody id="exerciseTable"></tbody>
+  </table>
+
+  <input type="text" id="exerciseDate" placeholder="Date">
+  <input type="text" id="exerciseWorkout" placeholder="Workout">
+  <button onclick="addExercise()">Add</button>
+</body>
+</html>

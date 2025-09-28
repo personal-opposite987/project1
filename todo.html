@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <p><a href="index.html">⬅ Back to Home</a></p>
+
+  <h2>To-Do List</h2>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Task</th>
+        <th>Progress</th>
+      </tr>
+    </thead>
+    <tbody id="todoTable"></tbody>
+  </table>
+
+  <input type="text" id="todoDate" placeholder="Date">
+  <input type="text" id="todoTask" placeholder="Task">
+  <input type="text" id="todoProgress" placeholder="Progress">
+  <button onclick="addTodo()">Add Task</button>
+</body>
+</html>
